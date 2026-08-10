@@ -1,13 +1,4 @@
 {
-  "itemGroup.modtutorial": "Example Mod Tab",
-  "block.modtutorial.example_block": "Example Block",
-  "item.modtutorial.example_item": "Example Item",
-
-  "modtutorial.configuration.title": "Mod Tutorial Configs",
-  "modtutorial.configuration.section.modtutorial.common.toml": "Mod Tutorial Configs",
-  "modtutorial.configuration.section.modtutorial.common.toml.title": "Mod Tutorial Configs",
-  "modtutorial.configuration.items": "Item List",
-  "modtutorial.configuration.logDirtBlock": "Log Dirt Block",
-  "modtutorial.configuration.magicNumberIntroduction": "Magic Number Text",
-  "modtutorial.configuration.magicNumber": "Magic Number"
+  "item.modtutorial.azurite": "Azurite",
+  "item.modtutorial.raw_azurite": "Raw Azurite"
 }
