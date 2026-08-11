@@ -1,4 +1,6 @@
 {
   "item.modtutorial.azurite": "Azurite",
-  "item.modtutorial.raw_azurite": "Raw Azurite"
+  "item.modtutorial.raw_azurite": "Raw Azurite",
+  "creativetab.modtutorial.azurite_items": "Azurite tutorial Items",
+  "creativetab.modtutorial.azurite_blocks": "Azurite Tutorial Blocks"
 }

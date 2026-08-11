@@ -1,5 +1,6 @@
 package com.gustavo.modtutorial;
 
+import com.gustavo.modtutorial.creativemodetab.ModCreativeModeTabs;
 import com.gustavo.modtutorial.item.ModItems;
 import org.slf4j.Logger;
 
@@ -33,8 +34,9 @@ public class ModTutorial {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 
-        ModItems.register(modEventBus);
+        ModCreativeModeTabs.register(modEventBus);
 
+        ModItems.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ModTutorial) to respond directly to events.
