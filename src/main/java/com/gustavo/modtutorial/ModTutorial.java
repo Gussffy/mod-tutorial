@@ -1,5 +1,6 @@
 package com.gustavo.modtutorial;
 
+import com.gustavo.modtutorial.block.ModBlocks;
 import com.gustavo.modtutorial.creativemodetab.ModCreativeModeTabs;
 import com.gustavo.modtutorial.item.ModItems;
 import org.slf4j.Logger;
@@ -38,6 +39,8 @@ public class ModTutorial {
 
         ModItems.register(modEventBus);
 
+        ModBlocks.register(modEventBus);
+
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ModTutorial) to respond directly to events.
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
@@ -58,6 +61,10 @@ public class ModTutorial {
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS){
             event.accept(ModItems.AZURITE);
             event.accept(ModItems.RAW_AZURITE);
+        }
+
+        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS){
+            event.accept(ModBlocks.AZURITE_BLOCK);
         }
     }
 

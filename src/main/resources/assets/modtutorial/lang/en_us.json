@@ -1,6 +1,12 @@
 {
   "item.modtutorial.azurite": "Azurite",
   "item.modtutorial.raw_azurite": "Raw Azurite",
+
+  "block.modtutorial.azurite_block": "Block of Azurite",
+  "block.modtutorial.raw_azurite_block": "Block of Raw Azurite",
+  "block.modtutorial.azurite_ore": "Azurite Ore",
+  "block.modtutorial.azurite_deeplslate_ore": "Azurite Deepslate Ore",
+
   "creativetab.modtutorial.azurite_items": "Azurite tutorial Items",
   "creativetab.modtutorial.azurite_blocks": "Azurite Tutorial Blocks"
 }
